@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "version": "10.0.0",
+      "path": "/supercharger-10.0.0.crx",
+      "size": 7375641,
+      "publishedAt": "2026-12-20T06:50:18+00:00"
+    },
+    {
       "version": "9.4.0",
       "path": "/supercharger-9.4.0.crx",
       "size": 7333144,
